@@ -1,0 +1,12 @@
+# the game and everything made from it: never in the repository
+*.zip
+*.iso
+game/
+dist/
+scratch/
+decomp/
+ghidra_project/
+deps/
+wrapper/build/
+__pycache__/
+*.pyc
